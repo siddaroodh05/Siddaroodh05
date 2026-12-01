@@ -32,37 +32,43 @@
 
 ## ⚡ About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 ```yaml
 name:       Siddaroodh
-role:       Backend Engineer / SDE Intern (open)
+role:
+  - Backend Engineer (Java / Spring Boot)
+  - Java GenAI Developer (Spring AI, RAG)
+  - SDE Intern (open to opportunities)
 education:  B.Tech CSE, Alliance University (2026)
 location:   Bengaluru, India
-focus:
-  - architecture
-  - authN / authZ
-  - transaction consistency
-  - concurrency
+focus:      [architecture, authN/authZ, transaction consistency, concurrency, GenAI]
 motto:      "If I can't load-test it, I don't trust it."
 ```
-
-</td>
-<td width="42%" valign="top">
-
+ 
 ### 🏆 Achievements
-- 🥇 **300+** DSA problems solved on LeetCode (Java)
-- 🥇 **Gold-rated** on HackerRank (Python)
-- ☁️ **OCI 2025** Certified Generative AI Professional
-
-### 🔭 Right Now
-- 🏦 `core-banking-system`
-- 🎮 `game-recommendation-rag`
-
-</td>
-</tr>
+ 
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>🥇 300+</h3>
+      <b>DSA problems</b><br/>
+      <sub>LeetCode · Java</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🥇 Gold</h3>
+      <b>HackerRank</b><br/>
+      <sub>Python</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>☁️ OCI 2025</h3>
+      <b>GenAI Professional</b><br/>
+      <sub>Oracle Certified</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🤖 Java GenAI</h3>
+      <b>Spring AI · RAG</b><br/>
+      <sub>ATS Launchpad · Game Recommender</sub>
+    </td>
+  </tr>
 </table>
 
 ## 📈 Proven, Not Promised
