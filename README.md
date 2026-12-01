@@ -16,62 +16,89 @@
   <img src="https://img.shields.io/badge/OCI%202025-GenAI%20Professional-FF1744?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI" />
 </p>
 
+<!-- ═══════════════ EVERYTHING BELOW IS RESTYLED ═══════════════ -->
+
 <p align="center">
-  <a href="mailto:siddaroodh2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-siddaroodh2004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/LinkedIn-Siddaroodh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://siddaroodh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/siddaroodh__2004/"><img src="https://img.shields.io/badge/LeetCode-siddaroodh__2004-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="mailto:siddaroodh2004@gmail.com"><img src="https://img.shields.io/badge/Email-siddaroodh2004@gmail.com-0f2027?style=flat-square&logo=gmail&logoColor=00D4FF&labelColor=203a43" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/LinkedIn-Siddaroodh-0f2027?style=flat-square&logo=linkedin&logoColor=00D4FF&labelColor=203a43" alt="LinkedIn" /></a>
+  <a href="https://siddaroodh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f2027?style=flat-square&logo=vercel&logoColor=00D4FF&labelColor=203a43" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/siddaroodh__2004/"><img src="https://img.shields.io/badge/LeetCode-siddaroodh__2004-0f2027?style=flat-square&logo=leetcode&logoColor=00D4FF&labelColor=203a43" alt="LeetCode" /></a>
+</p>
+
+<!-- ═══════════════ SNAKE GAME (eats your contribution graph) ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2c5364&height=70&section=header&text=%F0%9F%90%8D%20Snake%20vs%20My%20Commits&fontSize=26&fontColor=ffffff&fontAlignY=50" alt="snake title" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="80%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake.svg" />
+    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
-<!-- ═══════════════ TERMINAL CARD ═══════════════ -->
-## 👨‍💻 `whoami`
+<p align="center"><sub>🟩 Every green square is a day I shipped. The snake eats them all, then I plant more.</sub></p>
 
-```bash
-$ whoami
-siddaroodh — backend engineer
+<!-- ═══════════════ WHOAMI ═══════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
 
-$ cat about.txt
- role      : Backend Engineer / SDE Intern (open to opportunities)
- education : B.Tech CSE, Alliance University, Bengaluru (2026)
- focus     : architecture · authN/authZ · transaction consistency · concurrency
- mindset   : "If I can't load-test it, I don't trust it."
+## ⚡ About Me
 
-$ ls ./now
- core-banking-system/       # microservices, JWT, RBAC, optimistic locking
- game-recommendation-rag/   # RAG-based game recommender (in progress)
+<table>
+<tr>
+<td width="58%" valign="top">
 
-$ cat achievements.txt
- ✔ 300+ DSA problems solved on LeetCode (Java)
- ✔ Gold-rated on HackerRank (Python)
- ✔ OCI 2025 Certified Generative AI Professional
+```yaml
+name:       Siddaroodh
+role:       Backend Engineer / SDE Intern (open)
+education:  B.Tech CSE, Alliance University (2026)
+location:   Bengaluru, India
+focus:
+  - architecture
+  - authN / authZ
+  - transaction consistency
+  - concurrency
+motto:      "If I can't load-test it, I don't trust it."
 ```
 
-<!-- ═══════════════ IMPACT METRICS ═══════════════ -->
+</td>
+<td width="42%" valign="top">
+
+### 🏆 Achievements
+- 🥇 **300+** DSA problems solved on LeetCode (Java)
+- 🥇 **Gold-rated** on HackerRank (Python)
+- ☁️ **OCI 2025** Certified Generative AI Professional
+
+### 🔭 Right Now
+- 🏦 `core-banking-system`
+- 🎮 `game-recommendation-rag`
+
+</td>
+</tr>
+</table>
+
 ## 📈 Proven, Not Promised
 
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <h1>0</h1>
+      <h2>🛡️ 0</h2>
       <b>data leaks</b><br/>
       <sub>10 simultaneous requests,<br/>2 users sharing an idempotency key</sub>
     </td>
     <td align="center" width="25%">
-      <h1>100%</h1>
+      <h2>🎯 100%</h2>
       <b>balance accuracy</b><br/>
       <sub>35 concurrent requests<br/>with optimistic locking</sub>
     </td>
     <td align="center" width="25%">
-      <h1>0</h1>
+      <h2>🔁 0</h2>
       <b>duplicate transactions</b><br/>
       <sub>10 concurrent duplicates,<br/>DB-enforced idempotency</sub>
     </td>
     <td align="center" width="25%">
-      <h1>30+</h1>
+      <h2>🔌 30+</h2>
       <b>REST endpoints</b><br/>
       <sub>Auth · Account · Transaction<br/>services</sub>
     </td>
@@ -79,11 +106,12 @@ $ cat achievements.txt
 </table>
 
 <!-- ═══════════════ FEATURED PROJECT ═══════════════ -->
-## 🏦 Core Banking System
+## 🏦 Featured: Core Banking System
 
 > A microservices banking backend built around **correctness under concurrency**, not just CRUD.
 
 ```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#203a43','primaryTextColor':'#ffffff','lineColor':'#00D4FF','primaryBorderColor':'#00D4FF'}}}%%
 flowchart LR
     C([Client]) --> G{{API Gateway<br/>JWT check · routing}}
     G -. "Redis rate limit<br/>25 req / 2 min per user" .-> R[(Redis)]
@@ -103,100 +131,114 @@ flowchart LR
 
 | Area | What I built |
 | :-- | :-- |
-| **Authorization** | Fixed a cross-user gap in idempotent request handling and verified it with a concurrent 2-user test |
-| **Consistency** | Optimistic locking for transaction consistency under 35 concurrent requests |
-| **Idempotency** | Database-enforced key handling that removes duplicate processing |
-| **Auth** | JWT with refresh-token rotation and RBAC |
-| **Gateway** | Centralized routing and Redis rate limiting with structured `429` responses |
+| 🔑 **Authorization** | Fixed a cross-user gap in idempotent request handling and verified it with a concurrent 2-user test |
+| ⚖️ **Consistency** | Optimistic locking for transaction consistency under 35 concurrent requests |
+| 🔁 **Idempotency** | Database-enforced key handling that removes duplicate processing |
+| 🪪 **Auth** | JWT with refresh-token rotation and RBAC |
+| 🚪 **Gateway** | Centralized routing and Redis rate limiting with structured `429` responses |
 
 </details>
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <a href="https://github.com/digital-banking-platform/Core-Banking-System"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <a href="https://github.com/digital-banking-platform/Core-Banking-System"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
----
+<!-- ═══════════════ OTHER PROJECTS (side by side) ═══════════════ -->
+## 🚀 More Projects
 
-## 🤖 ATS Launchpad
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> AI-powered ATS: resume analysis, job matching, skill-gap detection and resume-based skill tests.
+### 🤖 ATS Launchpad
+AI-powered ATS: resume analysis, job matching, skill-gap detection and resume-based skill tests.
 
-- 🧠 **GPT-OSS-20B** via Spring AI for resume/job-fit analysis and skill-gap detection
-- ⚡ **Real-time SSE streaming** with JWT-based auth for progressive result delivery
-- 📄 **Apache Tika** for resume parsing across document formats
+- 🧠 **GPT-OSS-20B** via Spring AI for fit analysis and skill gaps
+- ⚡ **Real-time SSE streaming** with JWT-based auth
+- 📄 **Apache Tika** for parsing resumes across formats
 
-<p>
-  <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <a href="https://github.com/siddaroodh05/ATS-Launchpad"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-</p>
+<img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 
----
+<a href="https://github.com/siddaroodh05/ATS-Launchpad"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
 
-## 🎮 Currently Building: RAG Game Recommendation System
+</td>
+<td width="50%" valign="top">
 
+### 🎮 RAG Game Recommender
 Retrieval-augmented game recommendations, with LLM-generated queries and vector search.
 
-<a href="https://github.com/siddaroodh05/rag-game-recommendation-system"><img src="https://img.shields.io/badge/Status-In%20Progress-FFD700?style=for-the-badge" alt="In progress" /></a>
+- 🔎 Vector search over game data
+- 🧩 LLM-generated retrieval queries
+- 🛠️ Currently under active development
 
----
+<img src="https://img.shields.io/badge/Status-In%20Progress-FFD700?style=flat-square" />
 
+<a href="https://github.com/siddaroodh05/rag-game-recommendation-system"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Stock Portfolio Optimization
+Portfolio optimization in Python / Jupyter.
+
+<a href="https://github.com/siddaroodh05/Stock-Portfolio-Optimization"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 DMart Clone
+Responsive React storefront: cart, search, categories, product detail pages.
+
+<a href="https://github.com/siddaroodh05/DMart-Clone-React-E-Commerce-Web-Application"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/siddaroodh-portfolio"><img src="https://img.shields.io/badge/Portfolio%20Site-181717?style=flat-square&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
 </p>
 
 <table align="center">
-  <tr><td><b>Languages</b></td><td>Java · SQL · Python</td></tr>
-  <tr><td><b>Backend</b></td><td>Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST · Microservices · API Gateway</td></tr>
-  <tr><td><b>Data</b></td><td>PostgreSQL · Redis</td></tr>
-  <tr><td><b>Tools</b></td><td>Git · GitHub · Docker · Postman</td></tr>
-  <tr><td><b>Frontend</b></td><td>React.js</td></tr>
-  <tr><td><b>Core CS</b></td><td>DSA · OOP · DBMS · Operating Systems · Computer Networks</td></tr>
+  <tr><td><b>🧠 Languages</b></td><td>Java · SQL · Python</td></tr>
+  <tr><td><b>⚙️ Backend</b></td><td>Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST · Microservices · API Gateway</td></tr>
+  <tr><td><b>🗄️ Data</b></td><td>PostgreSQL · Redis</td></tr>
+  <tr><td><b>🛠️ Tools</b></td><td>Git · GitHub · Docker · Postman</td></tr>
+  <tr><td><b>🎨 Frontend</b></td><td>React.js</td></tr>
+  <tr><td><b>📚 Core CS</b></td><td>DSA · OOP · DBMS · Operating Systems · Computer Networks</td></tr>
 </table>
 
----
-
-## 📂 More Projects
-
-| Project | Description |
-| :-- | :-- |
-| [**rag-game-recommendation-system**](https://github.com/siddaroodh05/rag-game-recommendation-system) | Retrieval-augmented generation for game recommendations |
-| [**Stock-Portfolio-Optimization**](https://github.com/siddaroodh05/Stock-Portfolio-Optimization) | Portfolio optimization in Python / Jupyter |
-| [**DMart-Clone-React**](https://github.com/siddaroodh05/DMart-Clone-React-E-Commerce-Web-Application) | Responsive React storefront: cart, search, categories, PDP |
-| [**siddaroodh-portfolio**](https://github.com/siddaroodh05/siddaroodh-portfolio) | Personal portfolio site |
-
----
-
-## 📊 GitHub Activity
-
+<!-- ═══════════════ STATS ═══════════════ -->
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true" alt="Streak" />
-</p>
-<p align="center">
-  <img src="https://github.pumbas.net/api/contributions/Siddaroodh05?bgColour=161B22" alt="Contributions" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=siddaroodh05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF&icon_color=00D4FF" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddaroodh05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF" alt="Top languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Streak" />
+</p>
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
 </p>
 
-
-<!-- Contribution snake: needs the workflow in .github/workflows/snake.yml -->
-
-
----
-
+<!-- ═══════════════ CONNECT ═══════════════ -->
 ## 🤝 Let's Connect
 
 <p align="center"><i>Open to Backend Engineer / SDE Intern opportunities. Feel free to reach out.</i></p>
