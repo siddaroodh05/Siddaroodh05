@@ -218,10 +218,10 @@ Responsive React storefront: cart, search, categories, product detail pages.
 <!-- ═══════════════ STATS ═══════════════ -->
 ## 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=siddaroodh05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF&icon_color=00D4FF" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddaroodh05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF" alt="Top languages" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Streak" />
