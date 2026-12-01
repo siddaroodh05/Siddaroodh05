@@ -10,25 +10,14 @@
   </a>
 </p>
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://komarev.com/ghpvc/?username=siddaroodh05&style=for-the-badge&color=0E75B6&label=PROFILE+VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/badge/OPEN%20TO-Backend%20%2F%20SDE%20Intern-28A745?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/OCI%202025-GenAI%20Professional-FF1744?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI" />
-</p> -->
+</p> 
 
-<!-- ═══════════════ EVERYTHING BELOW IS RESTYLED ═══════════════ -->
 
-<!-- <p align="center">
-  <a href="mailto:siddaroodh2004@gmail.com"><img src="https://img.shields.io/badge/Email-siddaroodh2004@gmail.com-0f2027?style=flat-square&logo=gmail&logoColor=00D4FF&labelColor=203a43" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/LinkedIn-Siddaroodh-0f2027?style=flat-square&logo=linkedin&logoColor=00D4FF&labelColor=203a43" alt="LinkedIn" /></a>
-  <a href="https://siddaroodh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f2027?style=flat-square&logo=vercel&logoColor=00D4FF&labelColor=203a43" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/siddaroodh__2004/"><img src="https://img.shields.io/badge/LeetCode-siddaroodh__2004-0f2027?style=flat-square&logo=leetcode&logoColor=00D4FF&labelColor=203a43" alt="LeetCode" /></a>
-</p> -->
 
-<!-- ═══════════════ SNAKE GAME (eats your contribution graph) ═══════════════ -->
-<!-- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2c5364&height=70&section=header&text=%F0%9F%90%8D%20Snake%20vs%20My%20Commits&fontSize=26&fontColor=ffffff&fontAlignY=50" alt="snake title" />
-</p> -->
 
 <p align="center">
   <picture>
