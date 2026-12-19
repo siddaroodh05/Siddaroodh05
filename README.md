@@ -1,10 +1,6 @@
 <!-- ═══════════════ HEADER (animated wave) ═══════════════ -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:e0f7ff,50:b3e5fc,100:81d4fa&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=0f2027&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=0f4c75" />
-    <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" alt="header" />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" alt="header" />
 </p>
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
