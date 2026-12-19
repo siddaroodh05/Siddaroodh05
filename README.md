@@ -200,13 +200,6 @@ Responsive React storefront: cart, search, categories, product detail pages.
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 ## 🧰 Tech Stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
-  </picture>
-</p>
 
 <table align="center">
   <tr><td><b>🧠 Languages</b></td><td>Java · SQL · Python</td></tr>
