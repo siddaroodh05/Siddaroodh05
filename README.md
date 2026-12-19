@@ -1,23 +1,28 @@
 <!-- ═══════════════ HEADER (animated wave) ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" alt="header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:e0f7ff,50:b3e5fc,100:81d4fa&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=0f2027&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=0f4c75" />
+    <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" alt="header" />
+  </picture>
 </p>
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" alt="Typing animation" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0077B6&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" alt="Typing animation" />
+    </picture>
   </a>
 </p>
 
- <p align="center">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=siddaroodh05&style=for-the-badge&color=0E75B6&label=PROFILE+VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/badge/OPEN%20TO-Backend%20%2F%20SDE%20Intern-28A745?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/OCI%202025-GenAI%20Professional-FF1744?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI" />
-</p> 
-
-
-
+</p>
 
 <p align="center">
   <picture>
@@ -28,7 +33,11 @@
 </p>
 
 <!-- ═══════════════ WHOAMI ═══════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:0077B6,100:ffffff&height=3&section=header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
+</picture>
 
 ## ⚡ About Me
 
@@ -43,9 +52,9 @@ location:   Bengaluru, India
 focus:      [architecture, authN/authZ, transaction consistency, concurrency, GenAI]
 motto:      "If I can't load-test it, I don't trust it."
 ```
- 
+
 ### 🏆 Achievements
- 
+
 <table align="center">
   <tr>
     <td align="center" width="25%">
@@ -103,8 +112,8 @@ motto:      "If I can't load-test it, I don't trust it."
 
 > A microservices banking backend built around **correctness under concurrency**, not just CRUD.
 
+<!-- No theme directive on purpose: GitHub renders Mermaid in the viewer's own light/dark theme -->
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#203a43','primaryTextColor':'#ffffff','lineColor':'#00D4FF','primaryBorderColor':'#00D4FF'}}}%%
 flowchart LR
     C([Client]) --> G{{API Gateway<br/>JWT check · routing}}
     G -. "Redis rate limit<br/>25 req / 2 min per user" .-> R[(Redis)]
@@ -138,7 +147,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <a href="https://github.com/digital-banking-platform/Core-Banking-System"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/digital-banking-platform/Core-Banking-System"><img src="https://img.shields.io/badge/View%20Repo-30363D?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <!-- ═══════════════ OTHER PROJECTS (side by side) ═══════════════ -->
@@ -157,10 +166,10 @@ AI-powered ATS: resume analysis, job matching, skill-gap detection and resume-ba
 
 <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 
-<a href="https://github.com/siddaroodh05/ATS-Launchpad"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/ATS-Launchpad"><img src="https://img.shields.io/badge/View%20Repo-30363D?style=flat-square&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -174,7 +183,7 @@ Retrieval-augmented game recommendations, with LLM-generated queries and vector 
 
 <img src="https://img.shields.io/badge/Status-In%20Progress-FFD700?style=flat-square" />
 
-<a href="https://github.com/siddaroodh05/rag-game-recommendation-system"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/rag-game-recommendation-system"><img src="https://img.shields.io/badge/View%20Repo-30363D?style=flat-square&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -184,7 +193,7 @@ Retrieval-augmented game recommendations, with LLM-generated queries and vector 
 ### 📊 Stock Portfolio Optimization
 Portfolio optimization in Python / Jupyter.
 
-<a href="https://github.com/siddaroodh05/Stock-Portfolio-Optimization"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/Stock-Portfolio-Optimization"><img src="https://img.shields.io/badge/View%20Repo-30363D?style=flat-square&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -192,8 +201,8 @@ Portfolio optimization in Python / Jupyter.
 ### 🛒 DMart Clone
 Responsive React storefront: cart, search, categories, product detail pages.
 
-<a href="https://github.com/siddaroodh05/DMart-Clone-React-E-Commerce-Web-Application"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://github.com/siddaroodh05/siddaroodh-portfolio"><img src="https://img.shields.io/badge/Portfolio%20Site-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/DMart-Clone-React-E-Commerce-Web-Application"><img src="https://img.shields.io/badge/View%20Repo-30363D?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://github.com/siddaroodh05/siddaroodh-portfolio"><img src="https://img.shields.io/badge/Portfolio%20Site-30363D?style=flat-square&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -203,7 +212,11 @@ Responsive React storefront: cart, search, categories, product detail pages.
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
+  </picture>
 </p>
 
 <table align="center">
@@ -218,17 +231,20 @@ Responsive React storefront: cart, search, categories, product detail pages.
 <!-- ═══════════════ STATS ═══════════════ -->
 ## 📊 GitHub Stats
 
-<!-- <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=siddaroodh05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF&icon_color=00D4FF" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddaroodh05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=00D4FF" alt="Top languages" />
-</p> -->
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=siddaroodh05&theme=default&hide_border=true&background=FFFFFF&ring=0077B6&fire=0077B6&currStreakLabel=0077B6" />
+    <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Streak" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=light&font=JetBrains%20Mono&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+  </picture>
 </p>
 
 <!-- ═══════════════ CONNECT ═══════════════ -->
@@ -241,4 +257,8 @@ Responsive React storefront: cart, search, categories, product detail pages.
   <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%" alt="footer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:81d4fa,100:e0f7ff&height=130&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%" alt="footer" />
+</picture>
