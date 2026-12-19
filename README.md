@@ -20,20 +20,13 @@
   <img src="https://img.shields.io/badge/OCI%202025-GenAI%20Professional-FF1744?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI" />
 </p>
 
-<p align="center">
+ <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake.svg" />
-    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake.svg" /> 
+    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/siddaroodh05/siddaroodh05/output/github-snake-dark.svg" /> 
   </picture>
 </p>
-
-<!-- ═══════════════ WHOAMI ═══════════════ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:0077B6,100:ffffff&height=3&section=header" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
-</picture>
 
 ## ⚡ About Me
 
@@ -253,8 +246,4 @@ Responsive React storefront: cart, search, categories, product detail pages.
   <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:81d4fa,100:e0f7ff&height=130&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%" alt="footer" />
-</picture>
+
