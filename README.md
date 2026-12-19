@@ -1,12 +1,20 @@
 <!-- ═══════════════ HEADER (animated wave) ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" alt="header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:f7fbff,50:e8f2f8,100:d7e8f2&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=102a43&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=0077a8" />
+    <img alt="Siddaroodh — Backend Engineer" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=SIDDAROODH&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=19&descAlignY=64&descColor=00D4FF" />
+  </picture>
 </p>
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" alt="Typing animation" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0077A8&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" />
+      <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Concurrency-safe+backend+systems%2C+end+to+end;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Redis;I+prove+it+with+load+tests%2C+not+%22it+runs+on+my+machine%22;2026+B.Tech+CSE+%40+Alliance+University;Open+to+Backend+Engineer+%2F+SDE+Intern+roles" />
+    </picture>
   </a>
 </p>
 
@@ -28,7 +36,11 @@
 </p>
 
 <!-- ═══════════════ WHOAMI ═══════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:f7fbff,50:0077a8,100:f7fbff&height=3&section=header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00D4FF,100:0f2027&height=3&section=header" width="100%" alt="divider" />
+</picture>
 
 ## ⚡ About Me
 
@@ -104,7 +116,6 @@ motto:      "If I can't load-test it, I don't trust it."
 > A microservices banking backend built around **correctness under concurrency**, not just CRUD.
 
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#203a43','primaryTextColor':'#ffffff','lineColor':'#00D4FF','primaryBorderColor':'#00D4FF'}}}%%
 flowchart LR
     C([Client]) --> G{{API Gateway<br/>JWT check · routing}}
     G -. "Redis rate limit<br/>25 req / 2 min per user" .-> R[(Redis)]
@@ -203,7 +214,11 @@ Responsive React storefront: cart, search, categories, product detail pages.
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,git,github,react,python,postman&perline=10&theme=dark" alt="Tech stack" />
+  </picture>
 </p>
 
 <table align="center">
@@ -224,11 +239,19 @@ Responsive React storefront: cart, search, categories, product detail pages.
 </p> -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=siddaroodh05&theme=default&hide_border=true&background=ffffff&ring=0077A8&fire=E85D04&currStreakLabel=102A43" />
+    <img src="https://streak-stats.demolab.com?user=siddaroodh05&theme=tokyonight&hide_border=true&background=0f2027&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub streak stats" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=light&font=JetBrains%20Mono&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/siddaroodh__2004?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+  </picture>
 </p>
 
 <!-- ═══════════════ CONNECT ═══════════════ -->
@@ -241,4 +264,8 @@ Responsive React storefront: cart, search, categories, product detail pages.
   <a href="https://www.linkedin.com/in/siddaroodh-venkatapur-821551262/"><img src="https://img.shields.io/badge/Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%" alt="footer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:d7e8f2,100:f7fbff&height=130&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%" alt="footer" />
+</picture>
